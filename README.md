@@ -1,4 +1,4 @@
-# Import CSV File to Make Flashcards for Studying
+# CSV Flashcard Generator
 #### Video Demo: (https://www.youtube.com/watch?v=MOIv9CgeeVE)
 #### Description:
 
